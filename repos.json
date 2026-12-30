@@ -9,12 +9,6 @@
     "username": "needacounto",
     "images": true,
     "issueStartNumber": 1,
-    "issueEndNumber": 33
-  },
-  "stash3": {
-    "username": "needacounto",
-    "images": true,
-    "issueStartNumber": 1,
-    "issueEndNumber": 0
+    "issueEndNumber": 24
   }
 }
