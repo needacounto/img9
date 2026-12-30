@@ -1,0 +1,105 @@
+{
+  "skyway": {
+    "scheduler-max": 33
+  },
+  "repositories": {
+    "stash": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 2
+    },
+    "stash10": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 4
+    },
+    "stash11": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 13
+    },
+    "stash12": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 10
+    },
+    "stash13": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 2
+    },
+    "stash14": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 10
+    },
+    "stash15": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 0
+    },
+    "stash2": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 24
+    },
+    "stash3": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 8
+    },
+    "stash4": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 14
+    },
+    "stash5": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 4
+    },
+    "stash6": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 7
+    },
+    "stash7": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 9
+    },
+    "stash8": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 7
+    },
+    "stash9": {
+      "username": "needacounto",
+      "images": true,
+      "issueStartNumber": 1,
+      "issueEndNumber": 22
+    }
+  },
+  "formulas": [
+    "random",
+    "leftLeaning",
+    "rightLeaning1",
+    "rightLeaning1",
+    "recent20Percent",
+    "recent5Percent"
+  ]
+}
